@@ -17,3 +17,12 @@ export type Task = {
   updated_at: string
 }
 
+export type JournalEntry = {
+  id: string
+  title: string
+  content: string
+  mood: string
+  tags: string[] | null
+  created_at: string
+}
+

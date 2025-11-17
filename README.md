@@ -35,8 +35,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
   - Edit existing tasks (click Edit button or double-click)
   - Mark tasks as complete/incomplete
   - Delete tasks
-- **Journal** (`/journal`) - Journal entries page
-- **Progress** (`/progress`) - Progress tracking page
+- **Journal** (`/journal`) - Guided journaling workspace
+  - Capture title, narrative, and mood tags
+  - Visualize mood distribution and see recent reflections
+  - Auto-refresh option to pull the latest entries from Supabase
+- **Progress** (`/progress`) - Cross-page insights dashboard
+  - Weekly trends for completed tasks and journal entries
+  - Summary cards for completion rate, reflection cadence, and streaks
+  - Highlights of recent wins plus dominant mood signals
 
 ## Tech Stack
 
@@ -45,4 +51,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - TypeScript
 - Tailwind CSS
 - Supabase (Database & Backend)
+
+## Database Schema
+
+The `supabase-setup.sql` file provisions both the `tasks` and `journal_entries` tables (with row-level security and helpful indexes). Run it once in the Supabase SQL Editor to create everything you need for the Tasks, Journal, and Progress experiences.
 
